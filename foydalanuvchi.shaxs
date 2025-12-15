@@ -1,0 +1,17 @@
+{
+    "7163235798": {
+        "step": "name"
+    },
+    "1219590232": {
+        "name": "Jasur",
+        "phone": "998880743333",
+        "level": "Beginner",
+        "registered": true
+    },
+    "7485738561": {
+        "name": "Ravshan",
+        "phone": "+998957881803",
+        "level": "CEFR",
+        "registered": true
+    }
+}
